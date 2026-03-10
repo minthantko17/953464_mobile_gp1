@@ -1,17 +1,17 @@
-# google_map_in_flutter
+# Challenge of group 1 : google map flutter package
+## Min Thant Ko - 662115510
 
-A new Flutter project.
+![alt text](challenge_gp1.png)
 
-## Getting Started
+What I did for this challenge:
 
-This project is a starting point for a Flutter application.
+- I created a new flutter project and added the google_maps_flutter package to the pubspec.yaml file.
 
-A few resources to get you started if this is your first Flutter project:
+- edit android/app/src/main/AndroidManifest.xml file and add
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+``` xml
+<meta-data android:name="com.google.android.geo.API_KEY"
+               android:value="API-KEY-BLA-BLA"/>
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- update main.dart file to create mapwidget and display the map on app body.
